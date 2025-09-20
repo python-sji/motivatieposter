@@ -1,0 +1,20 @@
+body{
+	background-color: #FF9B00;
+	text-align: center;
+}
+img{
+	width: 100%;
+	border:10px solid #EBE389;
+	border-radius: 5px;
+	margin-top:100px;
+}
+h1, p{
+	color:#FFE100;
+	font-family: "Kranky", serif;
+  	font-weight: 400;
+  	font-style: normal;
+}
+.poster{
+	width:50%;
+	margin-left:25%;
+}
